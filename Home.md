@@ -6,6 +6,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/loq/and/register_exp](https://github.com/cuonic/SnapchatWiki/wiki/loq-and-register_exp)
 * [/ph/device](https://github.com/cuonic/SnapchatWiki/wiki/-ph-device)
 * [/bq/ip_routing](https://github.com/cuonic/SnapchatWiki/wiki/-bq-ip_routing)
+* [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
 
 # Android Versions
 
