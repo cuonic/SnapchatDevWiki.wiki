@@ -1,3 +1,7 @@
+# Endpoint
+
+/loq/and/register_exp
+
 # Description
 
 Request made to the server after receiving a new device token set. Could be used to mark a device token set as valid ?
