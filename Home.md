@@ -1,6 +1,6 @@
 Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat related needs !
 
-# Requests
+# Endpoints
 
 * [/loq/device_id](https://github.com/cuonic/SnapchatWiki/wiki/-loq-device_id)
 * [/loq/and/register_exp](https://github.com/cuonic/SnapchatWiki/wiki/loq-and-register_exp)
@@ -9,6 +9,6 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
 * [/bq/snaptag_download](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag_download)
 
-# Android Versions
+# Android Releases
 
 * [v9.14.0.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.0.0)
