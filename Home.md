@@ -12,6 +12,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/snaptag_download](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag_download)
 * [/bq/download_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_profile_data)
 * [/bq/upload_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-upload_profile_data)
+* [/bq/download_friends_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_friends_profile_data)
 * [/bq/and/find_nearby_friends](https://github.com/cuonic/SnapchatWiki/wiki/-bq-and-find_nearby_friends)
 
 # Android Releases
