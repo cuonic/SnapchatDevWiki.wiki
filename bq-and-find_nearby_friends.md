@@ -4,7 +4,7 @@
 
 # Description
 
-Used to find any nearby friends who need to also be looking for nearby friends at the same time. When you search for friends using this feature you are made visible to people within a certain range of your reported location.
+Used to find any nearby friends who need to also be looking for nearby friends at the same time. When you search for friends using this feature you are made visible to people within a certain range of your reported location who are also searching for friends via this tool.
 
 # Request
 
