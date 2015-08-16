@@ -9,6 +9,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/ip_routing](https://github.com/cuonic/SnapchatWiki/wiki/-bq-ip_routing)
 * [/bq/ip_routing_error](https://github.com/cuonic/SnapchatWiki/wiki/-bq-ip_routing_error)
 * [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
+* [/bq/snaptag](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag)
 * [/bq/snaptag_download](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag_download)
 * [/bq/download_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_profile_data)
 * [/bq/upload_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-upload_profile_data)
