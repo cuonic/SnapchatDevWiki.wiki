@@ -17,5 +17,16 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 
 # Android Releases
 
+### Beta
+
+* [v9.12.2.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.12.2.0-Beta)
+* [v9.12.2.1 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.12.2.1-Beta)
+* [v9.12.3.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.12.3.0-Beta)
+* [v9.13.0.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.0.0-Beta)
+* [v9.13.1.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.1.0-Beta)
+* [v9.13.2.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.2.0-Beta)
+
+### Stable
+
 * [v9.14.0.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.0.0)
 * [v9.14.1.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.1.0)
