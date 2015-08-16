@@ -28,5 +28,6 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 
 ### Stable
 
+* [v9.13.0.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.0.0)
 * [v9.14.0.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.0.0)
 * [v9.14.1.0](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.1.0)
