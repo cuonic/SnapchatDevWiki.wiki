@@ -1,6 +1,6 @@
 # Information
 
-* Size: 18.9 MB
+* Size: 18.5 MB
 * User Agent: `Snapchat/9.13.2.0 Beta (CINK FIVE; Android 4.1.2; gzip)`
 * APK SHA256 Digest: `FZ54SPoBPo3rTnDC7l+pUuCItF6gsgAqfcdJKZRz+Uw=`
 * APK Certificate SHA256 Digest: `Lxyq/KHtMNC044hj7vq+oOgVcR+kz3m4IlGaglnZWlg=`
