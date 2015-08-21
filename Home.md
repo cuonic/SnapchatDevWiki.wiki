@@ -10,6 +10,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 ### Captcha
 
 * [/bq/get_captcha](https://github.com/cuonic/SnapchatWiki/wiki/-bq-get_captcha)
+* [/bq/solve_captcha](https://github.com/cuonic/SnapchatWiki/wiki/-bq-solve_captcha)
 
 ### Device tokens
 
