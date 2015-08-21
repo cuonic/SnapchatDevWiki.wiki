@@ -1,1 +1,1 @@
-## [Return Home](https://github.com/cuonic/SnapchatWiki/wiki)
+# [Home](https://github.com/cuonic/SnapchatWiki/wiki)
