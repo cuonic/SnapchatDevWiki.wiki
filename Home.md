@@ -4,7 +4,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 
 ### Authentication
 
-* [/loq/login](https://github.com/cuonic/SnapchatWiki/wiki/loq-login)
+* [/loq/login](https://github.com/cuonic/SnapchatWiki/wiki/-loq-login)
 * [/ph/logout](https://github.com/cuonic/SnapchatWiki/wiki/-ph-logout)
 * [/loq/register](https://github.com/cuonic/SnapchatWiki/wiki/-loq-register)
 * [/loq/register_username](https://github.com/cuonic/SnapchatWiki/wiki/-loq-register_username)
@@ -17,7 +17,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 ### Device tokens
 
 * [/loq/device_id](https://github.com/cuonic/SnapchatWiki/wiki/-loq-device_id)
-* [/loq/and/register_exp](https://github.com/cuonic/SnapchatWiki/wiki/loq-and-register_exp)
+* [/loq/and/register_exp](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-register_exp)
 * [/ph/device](https://github.com/cuonic/SnapchatWiki/wiki/-ph-device)
 
 ### Location
