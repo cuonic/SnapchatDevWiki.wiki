@@ -31,4 +31,4 @@ The response is incredibly long and will be documented when I have the courage t
 
 ### How to generate a `dsig` in PHP
 
-`substr(hash_hmac('sha256', $username . "|" . $password . "|" . $timestamp . "|" . $req_token, $dtoken1v), 0, 20)`
+    substr(hash_hmac('sha256', $username . "|" . $password . "|" . $timestamp . "|" . $req_token, $dtoken1v), 0, 20);
