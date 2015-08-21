@@ -2,12 +2,27 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 
 # API Endpoints
 
+### Authentication
+
+* [/loq/login](https://github.com/cuonic/SnapchatWiki/wiki/loq-login)
+
+### Device tokens
+
 * [/loq/device_id](https://github.com/cuonic/SnapchatWiki/wiki/-loq-device_id)
 * [/loq/and/register_exp](https://github.com/cuonic/SnapchatWiki/wiki/loq-and-register_exp)
-* [/loq/loc_data](https://github.com/cuonic/SnapchatWiki/wiki/-loq-loc_data)
 * [/ph/device](https://github.com/cuonic/SnapchatWiki/wiki/-ph-device)
+
+### Location
+
+* [/loq/loc_data](https://github.com/cuonic/SnapchatWiki/wiki/-loq-loc_data)
+
+### Networking
+
 * [/bq/ip_routing](https://github.com/cuonic/SnapchatWiki/wiki/-bq-ip_routing)
 * [/bq/ip_routing_error](https://github.com/cuonic/SnapchatWiki/wiki/-bq-ip_routing_error)
+
+### Friends and profile data
+
 * [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
 * [/bq/snaptag](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag)
 * [/bq/snaptag_download](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag_download)
