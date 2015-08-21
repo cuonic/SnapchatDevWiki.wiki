@@ -5,6 +5,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 ### Authentication
 
 * [/loq/login](https://github.com/cuonic/SnapchatWiki/wiki/loq-login)
+* [/loq/register](https://github.com/cuonic/SnapchatWiki/wiki/-log-register)
 
 ### Device tokens
 
