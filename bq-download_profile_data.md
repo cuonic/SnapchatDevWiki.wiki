@@ -9,7 +9,7 @@ Used to obtain a given user's profile data
 # Request
 
 * `username_image`: The user's username
-* `size`: `MEDIUM`
+* `size`: `BIG` / `MEDIUM` / `THUMBNAIL`
 * `timestamp`
 * `req_token`
 * `username`
