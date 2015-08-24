@@ -1,6 +1,6 @@
 # Contents
 
-* `type`
+* `type`: `presence`
 * `id`
 * `header`:
     * `auth`:
