@@ -39,6 +39,19 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/download_friends_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_friends_profile_data)
 * [/bq/and/find_nearby_friends](https://github.com/cuonic/SnapchatWiki/wiki/-bq-and-find_nearby_friends)
 
+# Messaging Gateway
+
+### General Information
+
+* [Gateway servers and encryption](https://github.com/cuonic/SnapchatWiki/wiki/Gateway-servers-and-encryption)
+
+### Message Types
+
+* [connect](https://github.com/cuonic/SnapchatWiki/wiki/connect-Message)
+* [connect_response](https://github.com/cuonic/SnapchatWiki/wiki/connect_response-Message)
+* [ping](https://github.com/cuonic/SnapchatWiki/wiki/ping-Message)
+* [ping_response](https://github.com/cuonic/SnapchatWiki/wiki/ping_response-Message)
+
 # Android Releases
 
 ### Beta
