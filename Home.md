@@ -53,6 +53,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [ping_response](https://github.com/cuonic/SnapchatWiki/wiki/ping_response-Message)
 * [conversation](https://github.com/cuonic/SnapchatWiki/wiki/conversation-Message)
 * [presence](https://github.com/cuonic/SnapchatWiki/wiki/presence-Message)
+* [disconnect](https://github.com/cuonic/SnapchatWiki/wiki/disconnect-Message)
 * [error](https://github.com/cuonic/SnapchatWiki/wiki/error-Message)
 * [protocol_error](https://github.com/cuonic/SnapchatWiki/wiki/protocol_error-Message)
 
