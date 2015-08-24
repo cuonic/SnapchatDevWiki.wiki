@@ -52,6 +52,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [ping](https://github.com/cuonic/SnapchatWiki/wiki/ping-Message)
 * [ping_response](https://github.com/cuonic/SnapchatWiki/wiki/ping_response-Message)
 * [conversation](https://github.com/cuonic/SnapchatWiki/wiki/conversation-Message)
+* [conversation_message_response](https://github.com/cuonic/SnapchatWiki/wiki/conversation_message_response-Message)
 * [presence](https://github.com/cuonic/SnapchatWiki/wiki/presence-Message)
 * [message_release](https://github.com/cuonic/SnapchatWiki/wiki/message_release-Message)
 * [chat_message](https://github.com/cuonic/SnapchatWiki/wiki/chat_message-Message)
