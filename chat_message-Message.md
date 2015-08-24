@@ -3,8 +3,8 @@
 * `type`: `chat_message`
 * `id`
 * `body`
-    * `type`: `text`
-    * `text`: Chat message text
+    * `type`: `text` / `screenshot`
+    * `text`: Chat message text (Only when `type = text`)
 * `chat_message_id`: Random UUID
 * `seq_num`
 * `timestamp`
