@@ -1,3 +1,7 @@
+# Description
+
+Used to inform a list of recipients of your "on-line" state, and also informs of "Here" capability.
+
 # Contents
 
 * `type`: `presence`
