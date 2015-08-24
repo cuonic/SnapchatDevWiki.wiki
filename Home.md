@@ -51,6 +51,10 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [connect_response](https://github.com/cuonic/SnapchatWiki/wiki/connect_response-Message)
 * [ping](https://github.com/cuonic/SnapchatWiki/wiki/ping-Message)
 * [ping_response](https://github.com/cuonic/SnapchatWiki/wiki/ping_response-Message)
+* [conversation](https://github.com/cuonic/SnapchatWiki/wiki/conversation-Message)
+* [presence](https://github.com/cuonic/SnapchatWiki/wiki/presence-Message)
+* [error](https://github.com/cuonic/SnapchatWiki/wiki/error-Message)
+* [protocol_error](https://github.com/cuonic/SnapchatWiki/wiki/protocol_error-Message)
 
 # Android Releases
 
@@ -62,6 +66,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [v9.13.0.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.0.0-Beta)
 * [v9.13.1.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.1.0-Beta)
 * [v9.13.2.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.13.2.0-Beta)
+* [v9.14.1.0 Beta](https://github.com/cuonic/SnapchatWiki/wiki/Android-v9.14.1.0-Beta)
 
 ### Stable
 
