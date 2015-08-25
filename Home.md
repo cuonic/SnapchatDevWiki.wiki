@@ -1,5 +1,10 @@
 Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat related needs !
 
+# General Information
+
+* [Global variables](https://github.com/cuonic/SnapchatWiki/wiki/Global-variables)
+* [Generating the `req_token`](https://github.com/cuonic/SnapchatWiki/wiki/Generating-the-req_token)
+
 # API Endpoints
 
 ### Authentication
