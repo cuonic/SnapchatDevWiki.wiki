@@ -6,7 +6,7 @@
 
 This is a multi-functional endpoint that can change multiple account settings.
 
-# Send TFA Code
+# Send TFA Verification Code
 
 ## Description
 
@@ -56,6 +56,10 @@ Used to enable two factor authentication after receiving a verification code by 
 * `logged`: `false`
 * `message`
 
+## Notes
+
+This will send an email to the account's email address notifying the account owner of the activation of TFA.
+
 # Disable TFA
 
 ## Description
@@ -72,3 +76,25 @@ Used to disable two factor authentication
 ## Response
 
 * `logged`: `true` or `false`
+
+## Notes
+
+This will send an email to the account's email address notifying the account owner of the deactivation of TFA.
+
+# Verify email address
+
+## Description
+
+This will send / resend an email to the account's email address containing a verification URL.
+
+## Request
+
+* `action`: `verifyEmail`
+* `timestamp`
+* `req_token`
+* `username`
+
+## Response
+
+* `logged`: `true`
+* `message`: `Check email for confirmation link`
