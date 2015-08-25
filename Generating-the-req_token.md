@@ -26,9 +26,13 @@ When the user is not logged in, the token used is the `STATIC_TOKEN` (See [Globa
 # Python implementation
 
     def request_token(token, timestamp):
-        secret = "iEk21fuwZApXlz93750dmW22pw389dPwOk"
-        pattern = "0001110111101110001111010101111011010001001110011000110001000110"
         first = hashlib.sha256(SECRET + token).hexdigest()
         second = hashlib.sha256(str(timestamp) + SECRET).hexdigest()
         bits = [first[i] if c == "0" else second[i] for i, c in enumerate(pattern)]
         return "".join(bits)
+
+# Checking your implementation works
+
+Run the function with `token = STATIC_TOKEN` and `timestamp = 1440465889080`. You should have the following output:
+
+`930f125c0c2127086e5124e6f4ae9ba4a0e24d8919210a8bc9b43f14d6c51ebb`
