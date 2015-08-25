@@ -16,6 +16,7 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 ### Account settings
 
 * [/ph/settings](https://github.com/cuonic/SnapchatWiki/wiki/-ph-settings)
+* [/loq/and/change_email](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-change_email)
 
 ### Captcha
 
