@@ -11,6 +11,11 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/loq/and/change_password](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-change_password)
 * [/loq/and/get_password_strength](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-get_password_strength)
 * [/bq/reauth](https://github.com/cuonic/SnapchatWiki/wiki/-bq-reauth)
+* [/loq/two_fa_recovery_code](https://github.com/cuonic/SnapchatWiki/wiki/-loq-two_fa_recovery_code)
+
+### Account settings
+
+* [/ph/settings](https://github.com/cuonic/SnapchatWiki/wiki/-ph-settings)
 
 ### Captcha
 
