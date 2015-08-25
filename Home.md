@@ -8,6 +8,9 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/ph/logout](https://github.com/cuonic/SnapchatWiki/wiki/-ph-logout)
 * [/loq/register](https://github.com/cuonic/SnapchatWiki/wiki/-loq-register)
 * [/loq/register_username](https://github.com/cuonic/SnapchatWiki/wiki/-loq-register_username)
+* [/loq/and/change_password](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-change_password)
+* [/loq/and/get_password_strength](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-get_password_strength)
+* [/bq/reauth](https://github.com/cuonic/SnapchatWiki/wiki/-bq-reauth)
 
 ### Captcha
 
