@@ -57,6 +57,8 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 ### Miscallaneous
 
 * [/loq/all_updates](https://github.com/cuonic/SnapchatWiki/wiki/-loq-all_updates)
+* [/loq/clear_conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_conversation)
+* [/loq/clear_feed](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_feed)
 
 ### Undocumented endpoints
 
@@ -81,13 +83,10 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/loq/conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversation)
 * [/loq/conversations](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversations)
 * [/loq/two_fa_phone_verify](https://github.com/cuonic/SnapchatWiki/wiki/-loq-two_fa_phone_verify)
-* [/loq/all_updates](https://github.com/cuonic/SnapchatWiki/wiki/-loq-all_updates)
 * [/loq/conversation_auth_token](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversation_auth_token)
 * [/loq/double_post](https://github.com/cuonic/SnapchatWiki/wiki/-loq-double_post)
 * [/loq/send](https://github.com/cuonic/SnapchatWiki/wiki/-loq-send)
 * [/loq/retry](https://github.com/cuonic/SnapchatWiki/wiki/-loq-retry)
-* [/loq/clear_conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_conversation)
-* [/loq/clear_feed](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_feed)
 * [/ph/upload](https://github.com/cuonic/SnapchatWiki/wiki/-ph-upload)
 * [/ph/find_friends](https://github.com/cuonic/SnapchatWiki/wiki/-ph-find_friends)
 * [/ph/blob](https://github.com/cuonic/SnapchatWiki/wiki/-ph-blob)
