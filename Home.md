@@ -48,6 +48,7 @@ Welcome to the SnapchatWiki. This is a one-stop shop for all your Snapchat relat
 ### Friends and profile data
 
 * [/bq/friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-friend)
+* [/ph/find_friends](https://github.com/cuonic/SnapchatWiki/wiki/-ph-find_friends)
 * [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
 * [/bq/bests](https://github.com/cuonic/SnapchatWiki/wiki/-bq-bests)
 * [/bq/snaptag](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag)
@@ -91,7 +92,6 @@ Welcome to the SnapchatWiki. This is a one-stop shop for all your Snapchat relat
 * [/loq/send](https://github.com/cuonic/SnapchatWiki/wiki/-loq-send)
 * [/loq/retry](https://github.com/cuonic/SnapchatWiki/wiki/-loq-retry)
 * [/ph/upload](https://github.com/cuonic/SnapchatWiki/wiki/-ph-upload)
-* [/ph/find_friends](https://github.com/cuonic/SnapchatWiki/wiki/-ph-find_friends)
 * [/ph/blob](https://github.com/cuonic/SnapchatWiki/wiki/-ph-blob)
 
 # Messaging Gateway
