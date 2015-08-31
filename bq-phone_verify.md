@@ -26,7 +26,7 @@ Used to request a phone verification code and use a received phone verification 
 * `message_format`: The format of the SMS message
 * `param`: Internationalized phone number, where the SMS was sent to
 
-# Verifying a phone with a phone verification code
+# Verifying a phone number with a phone verification code
 
 ## Request
 
