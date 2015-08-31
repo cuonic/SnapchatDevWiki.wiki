@@ -17,6 +17,7 @@ Welcome to the SnapchatWiki. This is a one-stop shop for all your Snapchat relat
 * [/loq/and/get_password_strength](https://github.com/cuonic/SnapchatWiki/wiki/-loq-and-get_password_strength)
 * [/bq/reauth](https://github.com/cuonic/SnapchatWiki/wiki/-bq-reauth)
 * [/loq/two_fa_recovery_code](https://github.com/cuonic/SnapchatWiki/wiki/-loq-two_fa_recovery_code)
+* [/bq/phone_verify](https://github.com/cuonic/SnapchatWiki/wiki/-bq-phone_verify)
 
 ### Account settings
 
@@ -71,7 +72,6 @@ Welcome to the SnapchatWiki. This is a one-stop shop for all your Snapchat relat
 
 * [/bq/chat_media](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_media)
 * [/bq/auth_story_blob](https://github.com/cuonic/SnapchatWiki/wiki/-bq-auth_story_blob)
-* [/bq/phone_verify](https://github.com/cuonic/SnapchatWiki/wiki/-bq-phone_verify)
 * [/bq/delete_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-delete_profile_data)
 * [/bq/delete_story](https://github.com/cuonic/SnapchatWiki/wiki/-bq-delete_story)
 * [/bq/story_blob](https://github.com/cuonic/SnapchatWiki/wiki/-bq-story_blob)
