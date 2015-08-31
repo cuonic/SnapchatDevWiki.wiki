@@ -23,31 +23,6 @@ Used to provide all story and conversation info, or only the latest data that yo
 * `username`
 
 # Response
-# Endpoint
-
-/loq/all_updates
-
-# Description
-
-Used to provide all story and conversation info, or only the latest data that you haven't received yet.
-
-# Request
-
-* `checksums_dict`:
-    * `conversations_checksum`
-    * `stories_checksum`
-* `features_map`:
-    * `stories_delta_response`: `true`
-    * `conversations_delta_response`: `true`
-* `height`
-* `width`
-* `max_video_height`
-* `max_video_width`
-* `timestamp`
-* `req_token`
-* `username`
-
-# Response
 
 * `background_fetch_secret_key`: Base64 encoded random key
 * `discover`:
