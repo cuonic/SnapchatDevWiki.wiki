@@ -1,4 +1,4 @@
-Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat related needs !
+Welcome to the SnapchatWiki. This is a one-stop shop for all your Snapchat related needs !
 
 # General Information
 
@@ -46,7 +46,9 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 
 ### Friends and profile data
 
+* [/bq/friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-friend)
 * [/bq/suggest_friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-suggest_friend)
+* [/bq/bests](https://github.com/cuonic/SnapchatWiki/wiki/-bq-bests)
 * [/bq/snaptag](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag)
 * [/bq/snaptag_download](https://github.com/cuonic/SnapchatWiki/wiki/-bq-snaptag_download)
 * [/bq/download_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_profile_data)
@@ -54,22 +56,24 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/download_friends_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_friends_profile_data)
 * [/bq/and/find_nearby_friends](https://github.com/cuonic/SnapchatWiki/wiki/-bq-and-find_nearby_friends)
 
+### Conversations
+
+* [/loq/clear_conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_conversation)
+* [/loq/clear_feed](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_feed)
+* [/bq/chat_typing](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_typing)
+
 ### Miscallaneous
 
 * [/loq/all_updates](https://github.com/cuonic/SnapchatWiki/wiki/-loq-all_updates)
-* [/loq/clear_conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_conversation)
-* [/loq/clear_feed](https://github.com/cuonic/SnapchatWiki/wiki/-loq-clear_feed)
+* [/bq/user_exists](https://github.com/cuonic/SnapchatWiki/wiki/-bq-user_exists)
 
 ### Undocumented endpoints
 
 * [/bq/chat_media](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_media)
 * [/bq/auth_story_blob](https://github.com/cuonic/SnapchatWiki/wiki/-bq-auth_story_blob)
-* [/bq/friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-friend)
-* [/bq/bests](https://github.com/cuonic/SnapchatWiki/wiki/-bq-bests)
 * [/bq/phone_verify](https://github.com/cuonic/SnapchatWiki/wiki/-bq-phone_verify)
 * [/bq/delete_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-delete_profile_data)
 * [/bq/delete_story](https://github.com/cuonic/SnapchatWiki/wiki/-bq-delete_story)
-* [/bq/user_exists](https://github.com/cuonic/SnapchatWiki/wiki/-bq-user_exists)
 * [/bq/story_blob](https://github.com/cuonic/SnapchatWiki/wiki/-bq-story_blob)
 * [/bq/post_story](https://github.com/cuonic/SnapchatWiki/wiki/-bq-post_story)
 * [/bq/story_thumbnail](https://github.com/cuonic/SnapchatWiki/wiki/-bq-story_thumbnail)
@@ -77,7 +81,6 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/stories](https://github.com/cuonic/SnapchatWiki/wiki/-bq-stories)
 * [/bq/update_snaps](https://github.com/cuonic/SnapchatWiki/wiki/-bq-update_snaps)
 * [/bq/update_stories](https://github.com/cuonic/SnapchatWiki/wiki/-bq-update_stories)
-* [/bq/chat_typing](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_typing)
 * [/bq/upload_chat_media](https://github.com/cuonic/SnapchatWiki/wiki/-bq-upload_chat_media)
 * [/loq/conversation_share_media](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversation_share_media)
 * [/loq/conversation](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversation)
