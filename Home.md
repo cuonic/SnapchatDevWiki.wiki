@@ -54,6 +54,10 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/download_friends_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_friends_profile_data)
 * [/bq/and/find_nearby_friends](https://github.com/cuonic/SnapchatWiki/wiki/-bq-and-find_nearby_friends)
 
+### Miscallaneous
+
+* [/loq/all_updates](https://github.com/cuonic/SnapchatWiki/wiki/-loq-all_updates)
+
 ### Undocumented endpoints
 
 * [/bq/chat_media](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_media)
