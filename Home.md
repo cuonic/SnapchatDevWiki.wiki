@@ -54,6 +54,15 @@ Welcome to the SnapchatWiki.. This is a one-stop shop for all your Snapchat rela
 * [/bq/download_friends_profile_data](https://github.com/cuonic/SnapchatWiki/wiki/-bq-download_friends_profile_data)
 * [/bq/and/find_nearby_friends](https://github.com/cuonic/SnapchatWiki/wiki/-bq-and-find_nearby_friends)
 
+### Undocumented endpoints
+
+* [/bq/chat_media](https://github.com/cuonic/SnapchatWiki/wiki/-bq-chat_media)
+* [/bq/auth_story_blob](https://github.com/cuonic/SnapchatWiki/wiki/-bq-auth_story_blob)
+* [/bq/friend](https://github.com/cuonic/SnapchatWiki/wiki/-bq-friend)
+* [/bq/bests](https://github.com/cuonic/SnapchatWiki/wiki/-bq-bests)
+* [/loq/conversation_share_media](https://github.com/cuonic/SnapchatWiki/wiki/-loq-conversation_share_media)
+* [/ph/upload](https://github.com/cuonic/SnapchatWiki/wiki/-ph-upload)
+
 # Messaging Gateway
 
 ### General Information
