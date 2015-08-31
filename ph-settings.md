@@ -98,3 +98,44 @@ This will send / resend an email to the account's email address containing a ver
 
 * `logged`: `true`
 * `message`: `Check email for confirmation link`
+
+# Change story privacy
+
+## Description
+
+Enables the user to decide who can view their story
+
+## Request
+
+* `action`: `updateStoryPrivacy`
+* `privacySetting`: `CUSTOM`, `FRIENDS` or `EVERYONE`
+* `storyFriendsToBlock`: List of friend usernames that will not be able to see your story (Only required when `privacySetting = CUSTOM`
+* `timestamp`
+* `req_token`
+* `username`
+
+## Response
+
+* `logged`: `true` or `false`
+* `message`: `Story privacy updated`
+* `param`: The `privacySetting` sent in request
+
+# Change snap privacy settings
+
+## Description
+
+Allows the user to choose to receive snaps from everyone or friends only
+
+## Request
+
+* `action`: `updatePrivacy`
+* `privacySetting`: `0` to receive from everyone, `1` to receive from friends only
+* `timestamp`
+* `req_token`
+* `username`
+
+## Response
+
+* `logged`: `true` or `false`
+* `message`: `Snap privacy updated`
+* `param`: The `privacySetting` sent in request
