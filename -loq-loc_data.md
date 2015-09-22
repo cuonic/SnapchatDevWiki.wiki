@@ -4,7 +4,7 @@
 
 # Description
 
-Used to keep Snapchat up to date with your current position for providing geofilters and accurate weather information.
+Used to keep Snapchat™ up to date with your current position for providing geofilters and accurate weather information.
 
 # Request
 
