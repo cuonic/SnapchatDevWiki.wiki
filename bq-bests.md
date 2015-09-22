@@ -19,5 +19,5 @@ Used to get friend's scores.
 Array of arrays with friend username as key and an array as value
 
 * `[FRIEND_USERNAME]`:
-    * `best_friends`: `[]` (Snapchat does not provide best friend lists any more)
+    * `best_friends`: `[]` (Snapchat™ does not provide best friend lists any more)
     * `score`: Friend's score
