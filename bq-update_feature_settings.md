@@ -4,7 +4,7 @@
 
 # Description
 
-Used to modify the status of Snapchat "features"
+Used to modify the status of Snapchat™ "features"
 
 # Request
 
