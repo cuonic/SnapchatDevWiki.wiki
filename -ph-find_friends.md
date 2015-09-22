@@ -4,7 +4,7 @@
 
 # Description
 
-Used to find Snapchat users with your contact list.
+Used to find Snapchat™ users with your contact list.
 
 # Request
 
