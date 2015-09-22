@@ -4,7 +4,7 @@
 
 # Description
 
-Returns a list of people Snapchat think you should be friends with.
+Returns a list of people Snapchat™ think you should be friends with.
 
 # Request
 
@@ -28,7 +28,7 @@ Returns a list of people Snapchat think you should be friends with.
 
 ### List suggested friends
 
-* `suggested_friend_results`: List of Snapchat usernames
+* `suggested_friend_results`: List of Snapchat™ usernames
 
 ### Mark suggested friends as seen
 
