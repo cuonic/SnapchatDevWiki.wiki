@@ -12,7 +12,7 @@ Used to create a new account on the server.
 * `dtoken1i`: Obtained with [/loq/device_id](https://github.com/cuonic/SnapchatWiki/wiki/-loq-device_id)
 * `dsig`: SHA-256 HMAC of `[EMAIL]|[PASSWORD]|[TIMESTAMP]|[REQ_TOKEN]` with `dtoken1v` obtained with [`/loq/device_id`](https://github.com/cuonic/SnapchatWiki/wiki/-loq-device_id), cut down to 20 characters.
 * `birthday`: `YYYY-MM-DD`
-* `age`: Age calculated from birth date (Because SC can't do this kind of stuff server side, obviously.)
+* `age`: Age calculated from birth date (Because Snapchat™ can't do this kind of stuff server side, obviously.)
 * `email`: New account email
 * `password`: New account password
 * `timestamp`
@@ -21,7 +21,7 @@ Used to create a new account on the server.
 # Response
 
 * `auth_token`: Your "session cookie"
-* `default_username`: Snapchat recommended that you use this username
+* `default_username`: Snapchat™ recommends that you use this username
 * `default_username_status`: Whether the recommended username is available (`true` or `false`)
 * `email`: Your email address (in case you forgot)
 * `logged`
