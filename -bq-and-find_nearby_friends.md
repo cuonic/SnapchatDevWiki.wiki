@@ -34,7 +34,7 @@ Used to find any nearby friends who need to also be looking for nearby friends a
 
 ### Make yourself visible and search for friends
 
-* `nearby_snapchatters`: List of nearby Snapchat users
+* `nearby_snapchatters`: List of nearby Snapchat™ users
 * `polling_interval_millis`: Recommended duration between requests
 
 ### Make yourself invisible
