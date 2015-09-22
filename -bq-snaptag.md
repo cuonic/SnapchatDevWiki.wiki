@@ -27,5 +27,5 @@ Used to find out the user behind a Snaptag, and add them to your friends.
     * `friendmoji_string`
     * `ignored_link`
     * `name`: Friend's username
-    * `needs_love`: Whether Snapchat thinks your friend needs love or not
+    * `needs_love`: Whether Snapchat™ thinks your friend needs love or not
     * `type`
