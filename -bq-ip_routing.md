@@ -4,7 +4,7 @@
 
 # Description
 
-Currently useless, but could be used at any point by Snapchat to redirect users requests to other servers (geograpgically closer, non overloaded servers...)
+Currently useless, but could be used at any point by Snapchat™ to redirect users requests to other servers (geographically closer, non overloaded servers...) such as `app.snapchat.com`
 
 # Request
 
