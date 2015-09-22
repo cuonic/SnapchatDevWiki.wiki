@@ -1,4 +1,4 @@
-The `req_token` is Snapchat's dynamically generated authentication cookie. It takes a token and a timestamp as inputs and outputs a mix of two SHA-256 hashes, the mix is specified by the `HASH_PATTERN` [global variable](https://github.com/cuonic/SnapchatWiki/wiki/Global-variables).
+The `req_token` is a dynamically generated authentication cookie. It takes a token and a timestamp as inputs and outputs a mix of two SHA-256 hashes, the mix is specified by the `HASH_PATTERN` [global variable](https://github.com/cuonic/SnapchatWiki/wiki/Global-variables).
 
 When the user is not logged in, the token used is the `STATIC_TOKEN` (See [Global variables](https://github.com/cuonic/SnapchatWiki/wiki/Global-variables)). If the user is logged in, the token used is the user's `auth_token`, which is provided by the [`/loq/login`](https://github.com/cuonic/SnapchatWiki/wiki/-loq-login) endpoint.
 
