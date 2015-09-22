@@ -97,7 +97,7 @@ Used to provide all story and conversation info, or only the latest data that yo
     * `auth_token`
     * `birthday`: (Format: `YYYY-MM-DD`)
     * `can_view_mature_content`: `true` or `false`
-    * `cash_customer_id`: Snapchat username
+    * `cash_customer_id`: Snapchat™ username
     * `cash_provider`: `SQUARE`
     * `client_properties`:
         * `snapcach_new_tos_accepted`: `true` or `false`
