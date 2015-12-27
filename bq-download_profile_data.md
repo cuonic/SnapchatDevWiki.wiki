@@ -4,7 +4,7 @@
 
 # Description
 
-Used to obtain a given user's profile data
+Used to download a user's avatar.
 
 # Request
 
